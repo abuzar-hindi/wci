@@ -1,64 +1,47 @@
-'use client'
+"use client";
 
-import { useState, useEffect } from 'react'
-import Link from 'next/link'
-import { usePathname } from 'next/navigation'
-import { Button } from '@/components/ui/button'
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet'
-import { Menu, GraduationCap, Phone, Mail, ChevronRight } from 'lucide-react'
-import { cn } from '@/lib/utils'
+import { useState, useEffect } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Button } from "@/components/ui/button";
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Menu, GraduationCap, Phone, Mail, ChevronRight } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 const navLinks = [
-  { href: '/', label: 'Home' },
-  { href: '/about', label: 'About' },
-  { href: '/courses', label: 'Courses' },
-  { href: '/gallery', label: 'Gallery' },
-  { href: '/admission', label: 'Admission' },
-  { href: '/verify-certificate', label: 'Verify Certificate' },
-  { href: '/contact', label: 'Contact' },
-]
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
+  { href: "/courses", label: "Courses" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/admission", label: "Admission" },
+  { href: "/verify-certificate", label: "Verify Certificate" },
+  { href: "/contact", label: "Contact" },
+];
 
 export function Header() {
-  const [isOpen, setIsOpen] = useState(false)
-  const [scrolled, setScrolled] = useState(false)
-  const pathname = usePathname()
+  const [isOpen, setIsOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 20)
-    }
-    window.addEventListener('scroll', handleScroll)
-    return () => window.removeEventListener('scroll', handleScroll)
-  }, [])
+      setScrolled(window.scrollY > 20);
+    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   return (
     <>
-      {/* Top Bar */}
-      <div className="hidden bg-primary py-2 text-primary-foreground lg:block">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 text-sm sm:px-6 lg:px-8">
-          <div className="flex items-center gap-6">
-            <a href="tel:+919876543210" className="flex items-center gap-2 transition-opacity hover:opacity-80">
-              <Phone className="h-4 w-4" />
-              <span>+91 98765 43210</span>
-            </a>
-            <a href="mailto:info@worldcomputer.in" className="flex items-center gap-2 transition-opacity hover:opacity-80">
-              <Mail className="h-4 w-4" />
-              <span>info@worldcomputer.in</span>
-            </a>
-          </div>
-          <div className="flex items-center gap-4">
-            <span>Mon - Sat: 9:00 AM - 7:00 PM</span>
-          </div>
-        </div>
-      </div>
-
       {/* Main Header */}
-      <header className={cn(
-        "sticky top-0 z-50 w-full transition-all duration-300",
-        scrolled 
-          ? "border-b border-border bg-background/95 shadow-sm backdrop-blur supports-[backdrop-filter]:bg-background/80" 
-          : "bg-background"
-      )}>
+      <header
+        className={cn(
+          "sticky top-0 z-50 w-full transition-all duration-300",
+          scrolled
+            ? "border-b border-border bg-background/95 shadow-sm backdrop-blur supports-[backdrop-filter]:bg-background/80"
+            : "bg-background",
+        )}
+      >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex h-20 items-center justify-between">
             {/* Logo */}
@@ -67,7 +50,9 @@ export function Header() {
                 <GraduationCap className="h-7 w-7 text-primary-foreground" />
               </div>
               <div className="hidden sm:block">
-                <p className="text-xl font-bold text-foreground">World Computer</p>
+                <p className="text-xl font-bold text-foreground">
+                  World Computer
+                </p>
                 <p className="text-sm font-medium text-primary">Institute</p>
               </div>
             </Link>
@@ -80,9 +65,9 @@ export function Header() {
                   href={link.href}
                   className={cn(
                     "relative px-4 py-2 text-sm font-medium transition-colors rounded-lg",
-                    pathname === link.href 
-                      ? "text-primary bg-primary/10" 
-                      : "text-muted-foreground hover:text-primary hover:bg-primary/5"
+                    pathname === link.href
+                      ? "text-primary bg-primary/10"
+                      : "text-muted-foreground hover:text-secondary hover:bg-secondary/10",
                   )}
                 >
                   {link.label}
@@ -95,7 +80,11 @@ export function Header() {
 
             {/* CTA Button */}
             <div className="hidden items-center gap-4 lg:flex">
-              <Button size="lg" className="px-6 shadow-lg shadow-primary/25" asChild>
+              <Button
+                size="lg"
+                className="px-6 shadow-lg shadow-primary/25"
+                asChild
+              >
                 <Link href="/admission">
                   Apply Now
                   <ChevronRight className="ml-1 h-4 w-4" />
@@ -115,12 +104,18 @@ export function Header() {
                 <div className="flex h-full flex-col">
                   {/* Mobile Header */}
                   <div className="border-b border-border p-6">
-                    <Link href="/" onClick={() => setIsOpen(false)} className="flex items-center gap-3">
+                    <Link
+                      href="/"
+                      onClick={() => setIsOpen(false)}
+                      className="flex items-center gap-3"
+                    >
                       <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary">
                         <GraduationCap className="h-6 w-6 text-primary-foreground" />
                       </div>
                       <div>
-                        <p className="font-bold text-foreground">World Computer</p>
+                        <p className="font-bold text-foreground">
+                          World Computer
+                        </p>
                         <p className="text-sm text-primary">Institute</p>
                       </div>
                     </Link>
@@ -135,9 +130,9 @@ export function Header() {
                         onClick={() => setIsOpen(false)}
                         className={cn(
                           "flex items-center justify-between rounded-lg px-4 py-3 text-base font-medium transition-colors",
-                          pathname === link.href 
-                            ? "bg-primary/10 text-primary" 
-                            : "text-foreground hover:bg-secondary"
+                          pathname === link.href
+                            ? "bg-primary/10 text-primary"
+                            : "text-foreground hover:bg-secondary/10",
                         )}
                       >
                         {link.label}
@@ -148,14 +143,6 @@ export function Header() {
 
                   {/* Mobile Footer */}
                   <div className="border-t border-border p-4 space-y-4">
-                    <a href="tel:+919876543210" className="flex items-center gap-3 text-muted-foreground">
-                      <Phone className="h-5 w-5" />
-                      <span>+91 98765 43210</span>
-                    </a>
-                    <a href="mailto:info@worldcomputer.in" className="flex items-center gap-3 text-muted-foreground">
-                      <Mail className="h-5 w-5" />
-                      <span>info@worldcomputer.in</span>
-                    </a>
                     <Button asChild className="w-full" size="lg">
                       <Link href="/admission" onClick={() => setIsOpen(false)}>
                         Apply Now
@@ -169,5 +156,5 @@ export function Header() {
         </div>
       </header>
     </>
-  )
+  );
 }

@@ -59,10 +59,10 @@ export default function AdmissionPage() {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center">
               <Badge variant="outline" className="mb-4">Admissions Open</Badge>
-              <h1 className="text-balance text-4xl font-bold text-foreground sm:text-5xl">
+              <h1 className="text-balance text-4xl font-bold italic text-purple-900 sm:text-5xl">
                 Apply for Admission
               </h1>
-              <p className="mt-6 text-lg text-muted-foreground">
+              <p className="mt-6 text-md text-muted-foreground">
                 Take the first step towards your IT career. Fill out the form below 
                 and our team will contact you shortly.
               </p>
@@ -179,7 +179,7 @@ export default function AdmissionPage() {
                       'Modern computer lab facilities',
                       'Flexible batch timings',
                       'Affordable fee structure',
-                      '100% placement assistance',
+                      '75% placement assistance',
                       'Practical-oriented training',
                       'Free demo classes available',
                     ].map((item) => (
@@ -197,7 +197,7 @@ export default function AdmissionPage() {
                     <p className="mb-4 text-primary-foreground/80">
                       Call us for free career counseling and course guidance.
                     </p>
-                    <p className="text-2xl font-bold">+91 98765 43210</p>
+                    <p className="text-2xl font-bold">+91 72757 64091</p>
                     <p className="text-sm text-primary-foreground/70">Mon - Sat: 9:00 AM - 7:00 PM</p>
                   </CardContent>
                 </Card>

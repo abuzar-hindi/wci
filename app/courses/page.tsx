@@ -43,10 +43,10 @@ export default function CoursesPage() {
           <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center">
               <Badge variant="outline" className="mb-4 px-4 py-2">Our Courses</Badge>
-              <h1 className="text-balance text-4xl font-bold text-foreground sm:text-5xl">
+              <h1 className="text-balance text-4xl font-bold italic text-purple-900 sm:text-5xl">
                 Comprehensive Computer Courses
               </h1>
-              <p className="mt-6 text-lg text-muted-foreground">
+              <p className="mt-6 text-md text-muted-foreground">
                 Choose from our range of government-recognized courses designed to 
                 equip you with the skills needed for a successful career in IT.
               </p>
@@ -84,8 +84,8 @@ export default function CoursesPage() {
                         <div className="mb-4 flex flex-wrap items-center gap-3">
                           <Badge className="bg-primary text-primary-foreground">{course.name}</Badge>
                           <div className="flex items-center gap-2 rounded-full bg-secondary px-3 py-1 text-sm">
-                            <Clock className="h-4 w-4 text-primary" />
-                            <span className="text-muted-foreground">{course.duration}</span>
+                            <Clock className="h-4 w-4 text-white" />
+                            <span className="text-white">{course.duration}</span>
                           </div>
                         </div>
                         
@@ -134,11 +134,11 @@ export default function CoursesPage() {
               choose the right course based on your goals and background.
             </p>
             <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
-              <Button size="lg" variant="secondary" asChild>
+              <Button size="lg" variant="outline" asChild>
                 <Link href="/contact">Get Free Counseling</Link>
               </Button>
-              <Button size="lg" variant="outline" className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10" asChild>
-                <a href="tel:+919876543210">Call: +91 98765 43210</a>
+              <Button size="lg" className="border-primary-foreground/30 border text-primary-foreground hover:bg-primary-foreground/10" asChild>
+                <a href="tel:+919876543210">Call: +91 72757 64091</a>
               </Button>
             </div>
           </div>

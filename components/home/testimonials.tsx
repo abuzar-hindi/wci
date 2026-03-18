@@ -45,10 +45,10 @@ export function Testimonials() {
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-16 text-center">
           <Badge variant="outline" className="mb-4 px-4 py-2">Testimonials</Badge>
-          <h2 className="text-balance text-3xl font-bold text-foreground sm:text-4xl lg:text-5xl">
+          <h2 className="text-balance text-3xl italic font-bold text-purple-900 sm:text-4xl lg:text-5xl">
             What Our Students Say
           </h2>
-          <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
+          <p className="mx-auto mt-6 max-w-2xl text-md text-muted-foreground">
             Hear from our graduates who have successfully built their careers 
             after completing courses at World Computer Institute.
           </p>
@@ -68,7 +68,7 @@ export function Testimonials() {
                 {/* Rating */}
                 <div className="mb-4 flex gap-1">
                   {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
+                    <Star key={i} className="h-4 w-4 fill-accent text-accent" />
                   ))}
                 </div>
                 

@@ -11,42 +11,42 @@ import { X, ChevronLeft, ChevronRight, ZoomIn } from 'lucide-react'
 
 const galleryImages = [
   {
-    src: '/images/computer-lab.jpg',
+    src: '/images/computer-lab.jpeg',
     alt: 'Modern Computer Lab',
     category: 'Infrastructure',
   },
   {
-    src: '/images/classroom.jpg',
+    src: '/images/image02.jpeg',
     alt: 'Classroom Session',
     category: 'Classes',
   },
   {
-    src: '/images/hero-students.jpg',
+    src: '/images/image03.jpeg',
     alt: 'Students Learning',
     category: 'Students',
   },
   {
-    src: '/images/certificate-ceremony.jpg',
+    src: '/images/certificate-ceremony.jpeg',
     alt: 'Certificate Distribution',
     category: 'Events',
   },
   {
-    src: '/images/student-activity.jpg',
+    src: '/images/image01.jpeg',
     alt: 'Group Project Work',
     category: 'Activities',
   },
   {
-    src: '/images/typing-class.jpg',
+    src: '/images/image04.jpeg',
     alt: 'Typing Practice Session',
     category: 'Classes',
   },
   {
-    src: '/images/tally-course.jpg',
+    src: '/images/image05.jpeg',
     alt: 'Tally Training',
     category: 'Classes',
   },
   {
-    src: '/images/founder.jpg',
+    src: '/images/founder.png',
     alt: 'Our Founder',
     category: 'Team',
   },
